@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Kanishka%20Arde&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=circuits%20%2B%20code%20%2B%20a%20little%20bit%20of%20chaos&descAlignY=58&descSize=18" width="100%"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=7DF9FF&center=true&vCenter=true&width=650&lines=Hello+world!+👋;I+teach+machines+to+see+%26+think+🧠;I+also+make+robots+move+🤖;Chasing+exoplanets+in+my+free+time+🪐" alt="Typing SVG" />
+  <img src="./typing.svg" alt="Hello world! I teach machines to see and think" />
 </p>
 
 <p align="center">
@@ -92,9 +92,6 @@ A wall-painting robot built on an ESP32 for about ₹3,500, plus a tiny desktop 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=kanishkaaa13&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kanishkaaa13&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=kanishkaaa13&theme=tokyonight&no-frame=true&row=1&column=6" />
 </p>
 
 ## 💬 Let's Talk
