@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="50" viewBox="0 0 700 50">
+  <style>
+    text {
+      font-family: 'Fira Code', Consolas, monospace;
+      font-size: 20px;
+      fill: #7DF9FF;
+      text-anchor: middle;
+      opacity: 0;
+      animation-duration: 12s;
+      animation-iteration-count: infinite;
+      animation-name: show;
+    }
+    .l2 { animation-delay: 3s; }
+    .l3 { animation-delay: 6s; }
+    .l4 { animation-delay: 9s; }
+    @keyframes show {
+      0%   { opacity: 0; }
+      3%   { opacity: 1; }
+      22%  { opacity: 1; }
+      25%  { opacity: 0; }
+      100% { opacity: 0; }
+    }
+  </style>
+  <text class="l1" x="350" y="32">Hello world! 👋</text>
+  <text class="l2" x="350" y="32">I teach machines to see &amp; think 🧠</text>
+  <text class="l3" x="350" y="32">I also make robots move 🤖</text>
+  <text class="l4" x="350" y="32">Chasing exoplanets in my free time 🪐</text>
+</svg>
