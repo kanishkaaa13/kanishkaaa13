@@ -1,42 +1,58 @@
-<h1 align="center">Hi 👋, I'm Kanishka</h1>
+<h1 align="center">Hi 👋, I'm Kanishka Arde</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=600&lines=AI/ML+Engineer+in+the+making;Electronics+%26+Telecom+Engineering+@+I2IT+Pune;I+build+RAG+systems%2C+CV+pipelines+%26+robots" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=700&lines=Final-year+E%26TC+Engineering+@+I2IT+Pune;AI%2FML+%2B+Embedded+%26+Hardware+Engineer;I+build+RAG+systems%2C+robots+%26+ML+pipelines" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/kanishka-arde-345b9b287"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/kanishka-arde-345b9b287"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:kanishkaarde99@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://leetcode.com/Kanishkaaa_13"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
+  <a href="https://leetcode.com/u/Kanishkaaa_13"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
 </p>
 
 ---
 
 ### 👩‍💻 About Me
-- 🎓 Second-year B.E. Electronics & Telecommunication student at **I2IT Pune** (CGPA 9.31, graduating 2027)
-- 🤖 Building toward **AI/ML engineering** roles
-- 🔌 Hardware background: IoT sensor integration and embedded systems
-- 🔭 Into astronomy, hackathons (ISRO BAH, SIH, Tata InnoVent) and hardware tinkering
+- 🎓 Final-year B.E. in **Electronics & Telecommunication** at **I2IT Pune** (2023–2027), **CGPA 9.31/10**
+- 🤖 Working toward **AI/ML and software engineering** roles, with a strong **embedded and hardware** foundation
+- 🔌 Experience in schematic and component analysis, sensor interfacing, board-level debugging and automated testing
+- 🔭 Into astronomy, hackathons and building things that move
 
-### 🛠️ Tech Stack
-<p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,react,ts,flask,fastapi,postgres,sqlite,git,github,vscode,arduino,raspberrypi,tailwind,vite" />
-</p>
-
-**AI/ML:** LangChain · LangGraph · ChromaDB · XGBoost · CNNs · OpenCV · Ollama
+### 💼 Experience
+**Software Development Intern (QA)** · 512 Army Base Workshop, Pune · *Sep–Nov 2025*
+- Tested and debugged production modules against requirements and fixed defects before release
+- Turned requirements into technical specs and test cases with QA engineers
+- Added input validation and error handling that reduced downstream data errors
 
 ### 🚀 Featured Projects
 
 | Project | What it does | Stack |
 |---|---|---|
-| 🪐 **ExoSeekers** | Exoplanet transit detection on TESS light curves (ISRO BAH 2026); flagged 63 prime targets from one sector | BLS/TLS, 1D CNN + XGBoost, React/TS, Flask |
-| 📚 **AI-Knowledge-Assistant-v2** | RAG assistant with hybrid BM25 + vector search, reranking and an LLM verifier | FastAPI, LangGraph, ChromaDB, Ollama |
-| 🌾 **KrushiRakshak AI** | Crop disease/pest early-warning platform for Maharashtra farmers (SIH) | Multimodal ML, FastAPI, Postgres |
-| 🏥 **MediBot** | Hospital delivery robot with AprilTag navigation, A* planning and verified handover | Raspberry Pi, ESP32, OpenCV, Webots |
-| 🔥 **Forest Fire Detection** | Forest fire detection and prediction from weather data / images | Python, ML |
-| 🐱 **Neko** | Desktop virtual pet app | Electron, TypeScript, React |
+| 🏥 [**MediBot**](https://github.com/kanishkaaa13/Medibot_sim) | LiDAR-free autonomous hospital delivery robot: A* planning, AprilTag localization, obstacle replanning, RFID/face-verified handover. Webots 3D sim plus Flask dashboard | Raspberry Pi 4, ESP32, MPU-6050, OpenCV, Webots, Python |
+| 🎨 **RoboBrush** | Low-cost wall-painting robot with a 3-DoF servo arm, pump paint feed and ultrasonic wall sensing, controlled over Bluetooth (~₹3,500 BOM) | ESP32, Embedded C/C++ |
+| 🔥 [**Forest Fire Detection & Prediction**](https://github.com/kanishkaaa13/forest-fire) | 3-model ensemble with a live NASA FIRMS satellite feed and Leaflet.js dashboard; CI/CD via GitHub Actions, deployed on Render | Flask, PyTorch, NASA FIRMS API |
+| 📚 [**AI Knowledge Assistant (RAG)**](https://github.com/kanishkaaa13/AI-Knowledge-Assistant-) | 4-service RAG system with JWT auth, hybrid BM25 + vector search, streamed local-LLM answers and a retrieval evaluation pipeline | Next.js, FastAPI, PostgreSQL, ChromaDB, Ollama |
+| 🪐 **ExoSeekers** | Exoplanet transit detection on TESS light curves for ISRO BAH 2026; surfaced 63 prime targets from one sector | BLS/TLS, 1D CNN + XGBoost, React/TS, Flask |
+| 🌾 **KrushiRakshak AI** | Multimodal crop disease/pest early-warning platform for Maharashtra farmers (SIH) | FastAPI, PostgreSQL, ML |
 
-> 📌 Add repo links to each project name, e.g. `[ExoSeekers](https://github.com/kanishkaaa13/<repo>)`.
+### 🛠️ Tech Stack
+<p>
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,ts,react,nextjs,flask,fastapi,postgres,sqlite,pytorch,sklearn,opencv,linux,git,github,githubactions,arduino,raspberrypi,matlab,vite,tailwind" />
+</p>
+
+| Area | Skills |
+|---|---|
+| **Electronics & Hardware** | Digital/analog circuits, schematic reading, I2C, SPI, UART, GPIO, buck converters, BMS, oscilloscope, signal generator, multimeter |
+| **Embedded** | Raspberry Pi, ESP32, Arduino, MPU-6050 IMU, ultrasonic sensors, RFID, L298N, servo and DC motor control |
+| **Networking** | TCP/IP, TCP/UDP, DHCP, IPv4/IPv6, Wi-Fi fundamentals, REST APIs |
+| **AI/ML** | PyTorch, Scikit-learn, OpenCV, LangChain, LangGraph, ChromaDB, XGBoost, Ollama |
+| **Testing & DevOps** | Unit testing, test case design, GitHub Actions CI/CD, Git |
+
+### 🏆 Certifications & Hackathons
+- Cisco Cybersecurity Virtual Internship (2025)
+- Oracle Cloud Infrastructure AI Foundations (2026)
+- AICTE–Google AI-ML Virtual Internship (2025)
+- Participant: **ISRO Bharatiya Antariksh Hackathon** · **Smart India Hackathon** · **Tata Technologies InnoVent**
 
 ### 📊 GitHub Stats
 <p align="center">
@@ -44,11 +60,6 @@
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kanishkaaa13&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kanishkaaa13&theme=tokyonight&hide_border=true" />
-</p>
-
 ### 📬 Let's Connect
-Open to AI/ML internships and collaborations. Best way to reach me: **kanishkaarde99@gmail.com**
-
-<p align="center"><i>⭐ If you like something here, drop a star!</i></p>
+Open to **AI/ML, software and embedded/hardware** internships and full-time roles (2027 batch).
+Reach me at **kanishkaarde99@gmail.com**
